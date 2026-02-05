@@ -1,0 +1,15 @@
+# Docker volumes
+postgres_data/
+redis_data/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
